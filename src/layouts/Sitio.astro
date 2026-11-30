@@ -32,8 +32,9 @@ const secundaria: EstandarProps['subnav'] = {
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <slot name="head" />
   </Fragment>
-  <slot />
-  <slot name="pie" slot="pie"><PieSitio /></slot>
+  {/* email_off: Cloudflare no ofusca el correo ni inyecta email-decode.min.js, así el correo se lee sin JavaScript (30-nov-2026). */}
+  <Fragment set:html="<!--email_off-->" /><slot /><Fragment set:html="<!--/email_off-->" />
+  <Fragment slot="pie"><Fragment set:html="<!--email_off-->" /><slot name="pie"><PieSitio /></slot><Fragment set:html="<!--/email_off-->" /></Fragment>
 </Estandar>
 
 <style>
