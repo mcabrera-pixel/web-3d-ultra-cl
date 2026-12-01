@@ -1,11 +1,11 @@
 // El paquete @mcco/web-kit, el lockfile y los dos workflows del sitio apuntan al mismo tag del kit (docs/LOCKFILE.md del
-// kit: paquete, lockfile y workflows van juntos). El tag v1.5.4 apunta al commit 6932b66 del kit.
+// kit: paquete, lockfile y workflows van juntos). El tag v1.5.5 apunta al commit c241343 del kit.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
-const TAG = 'v1.5.4';
-const COMMIT = '6932b66f807ee3a0445f00280465397aae300d13';
+const TAG = 'v1.5.5';
+const COMMIT = 'c2413437d00110121bd977050257552fe024bcab';
 const ESPEC = `github:mcabrera-pixel/mcco-web-kit#${TAG}`;
 const leer = (ruta) => fs.readFileSync(new URL(`../${ruta}`, import.meta.url), 'utf8');
 
