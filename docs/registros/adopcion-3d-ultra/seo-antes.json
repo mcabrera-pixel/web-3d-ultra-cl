@@ -808,6 +808,39 @@
       },
       "status": 200,
       "expectedStatus": 200
+    },
+    "/blog/tabla-enlace-tag-sap-pi-gemelo-digital": {
+      "route": "/blog/tabla-enlace-tag-sap-pi-gemelo-digital",
+      "url": "https://3d-ultra.cl/blog/tabla-enlace-tag-sap-pi-gemelo-digital",
+      "lang": "es-cl",
+      "title": "Tabla de enlace TAG, SAP y PI: la base de un gemelo digital",
+      "description": "Qué es la tabla que une cada TAG del modelo 3D con su equipo SAP y su punto de PI, qué columnas lleva y qué debe preparar tu área de mantención.",
+      "h1": "Tabla de enlace TAG, SAP y PI: la base de un gemelo digital",
+      "canonical": "https://3d-ultra.cl/blog/tabla-enlace-tag-sap-pi-gemelo-digital",
+      "alternates": [],
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+      "jsonld": [],
+      "anchors": [
+        "#lo-que-suele-aparecer-al-cruzar-las-listas",
+        "#std-contenido",
+        "#std-gnav-enlaces",
+        "#tres-nombres-para-la-misma-bomba",
+        "#una-fila-de-la-tabla"
+      ],
+      "contacts": {
+        "forms": [],
+        "mailto": [
+          "mcabrera@mccocopper.cl"
+        ],
+        "whatsapp": [
+          "https://wa.me/56979860843?text=Hola%2C%20vengo%20de%203d-ultra.cl%20(Tabla%20de%20enlace%20TAG%2C%20SAP%20y%20PI%3A%20la%20base%20de%20un%20gemelo%20digital)%20y%20quiero%20cotizar."
+        ],
+        "contactAnchors": [
+          "/#contacto"
+        ]
+      },
+      "status": 200,
+      "expectedStatus": 200
     }
   }
 }
