@@ -841,6 +841,36 @@
       },
       "status": 200,
       "expectedStatus": 200
+    },
+    "/blog/ensayar-montaje-parada-modelo-3d-maquetas": {
+      "route": "/blog/ensayar-montaje-parada-modelo-3d-maquetas",
+      "url": "https://3d-ultra.cl/blog/ensayar-montaje-parada-modelo-3d-maquetas",
+      "lang": "es-cl",
+      "title": "Ensayar un montaje antes de la parada: modelo 3D y maquetas",
+      "description": "Cómo ensayar un montaje complejo antes de una parada de planta con un modelo 3D de la planta actual, revisión de interferencias y maquetas impresas a escala.",
+      "h1": "Ensayar un montaje antes de la parada: modelo 3D y maquetas",
+      "canonical": "https://3d-ultra.cl/blog/ensayar-montaje-parada-modelo-3d-maquetas",
+      "alternates": [],
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+      "jsonld": [],
+      "anchors": [
+        "#std-contenido",
+        "#std-gnav-enlaces"
+      ],
+      "contacts": {
+        "forms": [],
+        "mailto": [
+          "mcabrera@mccocopper.cl"
+        ],
+        "whatsapp": [
+          "https://wa.me/56979860843?text=Hola%2C%20vengo%20de%203d-ultra.cl%20(Ensayar%20un%20montaje%20antes%20de%20la%20parada%3A%20modelo%203D%20y%20maquetas)%20y%20quiero%20cotizar."
+        ],
+        "contactAnchors": [
+          "/#contacto"
+        ]
+      },
+      "status": 200,
+      "expectedStatus": 200
     }
   }
 }
